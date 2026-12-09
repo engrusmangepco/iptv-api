@@ -1,79 +1,124 @@
-📺央视频道,#genre#
-CCTV-1
-CCTV-2
-CCTV-3
-CCTV-4
-CCTV-5
-CCTV-5+
-CCTV-6
-CCTV-7
-CCTV-8
-CCTV-9
-CCTV-10
-CCTV-11
-CCTV-12
-CCTV-13
-CCTV-14
-CCTV-15
-CCTV-16
-CCTV-17
-CETV-1
-CETV-2
-CETV-3
-CETV-4
+News & Current Affairs,#genre#
+    Abb Takk
+    Samaa TV
+    AAJ News
+    Dunya TV News
+    Express News
+    Geo News
+    Dawn News
+    Global News
+    Lahore News
+    On News HD
+    Khyber News
+    Sun News
+    K21 News
+    14 News HD
+    Channel 4 News
+    NTN News
 
-📡卫视频道,#genre#
-广东卫视
-香港卫视
-浙江卫视
-湖南卫视
-北京卫视
-湖北卫视
-黑龙江卫视
-安徽卫视
-重庆卫视
-东方卫视
-东南卫视
-甘肃卫视
-广西卫视
-贵州卫视
-海南卫视
-河北卫视
-河南卫视
-吉林卫视
-江苏卫视
-江西卫视
-辽宁卫视
-内蒙古卫视
-宁夏卫视
-青海卫视
-山东卫视
-山西卫视
-陕西卫视
-四川卫视
-深圳卫视
-三沙卫视
-天津卫视
-西藏卫视
-新疆卫视
-云南卫视
+General Entertainment,#genre#
+    Hum TV
+    Hum Sitaray
+    Hum Masala
+    Play Entertainment
+    Apna Channel
+    Dunya Entertainment
+    Express Entertainment
+    A1 TV
+    Apna Channel
+    Dharti TV
+    Labbaik TV
+    Oxygen
+    CHANNEL 5
+    Punjab TV
+    Star Asia
 
-☘️广东频道,#genre#
-广东珠江
-广东体育
-广东新闻
-广东卫视
-广东民生
-大湾区卫视
-广州综合
-广州影视
-广州竞赛
-江门综合
-江门侨乡生活
-佛山综合
-深圳卫视
-汕头综合
-汕头经济
-汕头文旅
-茂名综合
-茂名公共
+Movies & Specialized Content,#genre#
+    Minimax Pakistan
+    Cine Max
+    Movie One
+    Silver Screen
+    BS Film
+    FilmAsia
+    Filmax
+    Filmazia Punjabi
+    Star Movies
+    Sony Max
+    8XM
+    Jalwa
+    Max TV 
+
+Bollywood / Hindi Movie Channels,#genre#
+    Star Gold
+    Sony Max
+    Zee Cinema
+    &pictures
+    Colors Cineplex
+
+Secondary & Classic Hindi Movie Channels,#genre#
+    Star Gold 2
+    Star Gold Select
+    Sony Max 2
+    Sony Wah
+    Zee Bollywood
+    Zee Action
+    Zee Classic
+    Zee Anmol Cinema
+    Colors Cineplex Bollywood
+    Colors Cineplex Superhits
+    Star Utsav Movies
+    Star Gold Romance
+    Star Gold Thrills
+    UTV Action 
+
+Movie Channels,#genre#
+    B4U Movies
+    B4U Kadak
+    Dhinchaak
+    Goldmines
+    Manoranjan TV
+    Maha Movie
+    Enterr10 Movies
+    ABZY MOVIES
+    Bflix Movies
+    Cinema TV India
+    Wow Cinema One
+    Surya Cinema
+    Box Cinema 
+
+Punjabi Movie & General Entertainment Channels,#genre#
+    PTC Punjabi (and PTC Punjabi Gold, PTC Punjabi HD)
+    Zee Punjabi
+    Colors Punjabi
+    DD Punjabi
+    MH One
+    Manoranjan Movies
+    Movie Punjab
+    Pitaara (Movies)
+    PTC Chakde 
+
+Punjabi Music, News & Specialized Channels,#genre#
+    9X Tashan
+    PTC Music
+    PTC News
+    PTC Simran
+    Tabbar Hits
+    World Punjabi News / World Punjabi TV
+    Fateh TV
+    Living India News
+    ABP Sanjha
+    Global Punjab
+    Maha Punjabi
+    MH 1 Music / MH 1 News
+    Punjabi Hits
+    Wah Punjabi 
+
+Hollywood / English Movie Channels,#genre#
+    Star Movies
+    Sony PIX
+    Movies Now
+    MNX 
+    MN+ 
+    Romedy Now
+    &flix
+    &prive HD
