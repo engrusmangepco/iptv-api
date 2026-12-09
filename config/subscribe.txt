@@ -11,3 +11,4 @@ https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/refs/heads/main/real_
 https://iptv-org.github.io/iptv/languages/urd.m3u
 https://iptv-org.github.io/iptv/languages/hin.m3u
 https://romaxa55.github.io/world_ip_tv/output/index.m3u
+https://iptv-org.github.io/iptv/index.m3u
